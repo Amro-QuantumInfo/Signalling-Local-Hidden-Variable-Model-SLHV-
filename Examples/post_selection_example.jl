@@ -5,7 +5,7 @@ strategies = generate_strategies(na, nb, nx, ny)
 
 function post_selected_props(η0, η1)
     """
-    Theis function takes as an input the detection efficiencies η0 and η1 of the first and second outcome respectively of both Alice and Bob. 
+    This function takes as an input the detection efficiencies η0 and η1 of the first and second outcome respectively of both Alice and Bob. 
     The function returns the post-selected probability distribution as described in Eq.23, where the orginal distribution, in this example
     is the CHSH distribution (p(a,b|x,y)=.25*(1 + (-1)^(a + b + x*y) / sqrt(2))).
     η0: Detection efficiency of the first outcome of both Alice and Bob.
